@@ -12,7 +12,7 @@ Pure HTML, CSS and a little vanilla JavaScript on top of Bootstrap 5. RTL and Pe
 ![RTL ready](https://img.shields.io/badge/RTL-ready-success)
 [![GitHub stars](https://img.shields.io/github/stars/YOUR-USERNAME/REPO-NAME?style=social)](https://github.com/YOUR-USERNAME/REPO-NAME/stargazers)
 
-[**Live demo**](https://YOUR-USERNAME.github.io/REPO-NAME/) · [فارسی](README.fa.md) · [Report a bug](https://github.com/YOUR-USERNAME/REPO-NAME/issues)
+[**Live demo**](https://ariansaed.github.io/nexus-gaming-login-bootstrap5/) · [فارسی](README.fa.md) · [Report a bug](https://github.com/ariansaed/nexus-gaming-login-bootstrap5/issues)
 
 <img src="assets/login.webp" alt="NEXUS gaming login page: dark glass card with neon gradient button and glowing background" width="860">
 

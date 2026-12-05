@@ -10,7 +10,7 @@
 ![RTL ready](https://img.shields.io/badge/RTL-ready-success)
 [![GitHub stars](https://img.shields.io/github/stars/YOUR-USERNAME/REPO-NAME?style=social)](https://github.com/YOUR-USERNAME/REPO-NAME/stargazers)
 
-[**دمو زنده**](https://YOUR-USERNAME.github.io/REPO-NAME/) · [English](README.md) · [گزارش مشکل](https://github.com/YOUR-USERNAME/REPO-NAME/issues)
+[**دمو زنده**](https://ariansaed.github.io/nexus-gaming-login-bootstrap5/) · [English](README.md) · [گزارش مشکل](https://github.com/ariansaed/nexus-gaming-login-bootstrap5/issues)
 
 <img src="assets/login.webp" alt="صفحه ورود NEXUS با کارت شیشه‌ای تیره و دکمه نئونی" width="860">
 
