@@ -61,7 +61,7 @@
 </div>
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/REPO-NAME.git
+git clone https://github.com/ariansaed/nexus-gaming-login-bootstrap5.git
 cd REPO-NAME
 # سپس index.html را در مرورگر باز کن
 ```
@@ -83,7 +83,7 @@ npx serve .
 1. پروژه را روی گیت‌هاب push کن.
 2. به **Settings → Pages** برو.
 3. گزینه **Deploy from a branch** و شاخه `main` و پوشه `/ (root)` را انتخاب کن.
-4. دمو در آدرس `https://YOUR-USERNAME.github.io/REPO-NAME/` در دسترس می‌شود.
+4. دمو در آدرس `https://github.com/ariansaed/nexus-gaming-login-bootstrap5/` در دسترس می‌شود.
 
 > صفحه، بوتسترپ و فونت وزیرمتن را از CDN می‌گیرد؛ پس بار اول به اینترنت نیاز دارد.
 

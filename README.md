@@ -61,7 +61,7 @@ Pure HTML, CSS and a little vanilla JavaScript on top of Bootstrap 5. RTL and Pe
 **Option 1 — open the file**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/REPO-NAME.git
+git clone https://github.com/ariansaed/nexus-gaming-login-bootstrap5.git
 cd REPO-NAME
 # then open index.html in your browser
 ```
@@ -77,7 +77,7 @@ npx serve .
 1. Push the repository to GitHub.
 2. Go to **Settings → Pages**.
 3. Choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
-4. Your demo will be available at `https://YOUR-USERNAME.github.io/REPO-NAME/`.
+4. Your demo will be available at `https://github.com/ariansaed/nexus-gaming-login-bootstrap5/`.
 
 > The page loads Bootstrap and the Vazirmatn font from CDNs, so it needs an internet connection the first time.
 
