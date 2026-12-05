@@ -1,0 +1,354 @@
+ 
+    /* ---------- Design tokens ---------- */
+    :root {
+      color-scheme: dark;
+      --nx-bg: #070914;
+      --nx-text: #eef2ff;
+      --nx-label: #e2e8f0;
+      --nx-muted: #94a3b8;
+      --nx-faint: #64748b;
+      --nx-placeholder: #475569;
+      --nx-blue: #93c5fd;
+      --nx-blue-soft: #bfdbfe;
+      --nx-violet: #c4b5fd;
+      --nx-violet-soft: #ddd6fe;
+      --nx-rose: #fda4af;
+      --bs-body-font-family: "Vazirmatn", sans-serif;
+    }
+
+    body {
+      font-family: "Vazirmatn", sans-serif;
+      background: var(--nx-bg);
+      color: var(--nx-text);
+      overflow-x: hidden;
+    }
+
+    /* ---------- Background scene ---------- */
+    .scene {
+      background:
+        radial-gradient(ellipse at 18% 18%, rgba(35, 91, 255, .20), transparent 34%),
+        radial-gradient(ellipse at 82% 78%, rgba(174, 42, 255, .16), transparent 36%),
+        linear-gradient(135deg, #070914 0%, #0b1021 48%, #080914 100%);
+    }
+    .backdrop-layer {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: -1;
+    }
+    .grid-overlay {
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(120,145,255,.055) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(120,145,255,.055) 1px, transparent 1px);
+      background-size: 46px 46px;
+      mask-image: linear-gradient(to bottom, black, transparent 92%);
+      -webkit-mask-image: linear-gradient(to bottom, black, transparent 92%);
+    }
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(66px);
+      opacity: .68;
+      will-change: transform;
+      mix-blend-mode: screen;
+    }
+    .orb-blue {
+      width: clamp(280px, 43vw, 680px);
+      height: clamp(280px, 43vw, 680px);
+      top: -18%; left: -12%;
+      background: radial-gradient(circle at 35% 35%, rgba(35,115,255,.95), rgba(23,74,255,.42) 42%, transparent 72%);
+      animation: blue-roam 17s cubic-bezier(.45,0,.35,1) infinite alternate;
+    }
+    .orb-violet {
+      width: clamp(300px, 48vw, 720px);
+      height: clamp(300px, 48vw, 720px);
+      right: -15%; bottom: -24%;
+      background: radial-gradient(circle at 40% 40%, rgba(174,54,255,.92), rgba(124,42,255,.42) 43%, transparent 72%);
+      animation: violet-roam 21s cubic-bezier(.45,0,.35,1) infinite alternate;
+      animation-delay: -7s;
+    }
+    .orb-cyan {
+      width: clamp(220px, 32vw, 520px);
+      height: clamp(220px, 32vw, 520px);
+      top: 38%; right: 12%;
+      background: radial-gradient(circle, rgba(28,210,255,.68), rgba(28,130,255,.28) 45%, transparent 72%);
+      animation: cyan-roam 19s ease-in-out infinite alternate;
+      animation-delay: -11s;
+    }
+    .orb-pink {
+      width: clamp(210px, 30vw, 460px);
+      height: clamp(210px, 30vw, 460px);
+      top: 42%; left: 18%;
+      background: radial-gradient(circle, rgba(213,52,255,.68), rgba(151,42,255,.25) 46%, transparent 72%);
+      animation: pink-roam 23s ease-in-out infinite alternate;
+      animation-delay: -4s;
+    }
+
+    /* ---------- Card & fields ---------- */
+    .auth-wrap { max-width: 460px; }
+
+    .glass {
+      background: linear-gradient(145deg, rgba(18,25,48,.84), rgba(9,13,28,.76));
+      border: 1px solid rgba(164,184,255,.17);
+      border-radius: 1.5rem;
+      box-shadow: 0 24px 90px rgba(0,0,0,.48), inset 0 1px 0 rgba(255,255,255,.055);
+      -webkit-backdrop-filter: blur(22px);
+      backdrop-filter: blur(22px);
+    }
+
+    .form-label {
+      color: var(--nx-label);
+      font-size: .875rem;
+      font-weight: 500;
+      margin-bottom: .5rem;
+    }
+
+    .field {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      padding-inline: 1rem;
+      border-radius: .75rem;
+      background: rgba(5,9,22,.72);
+      border: 1px solid rgba(135,154,207,.22);
+      transition: border-color .25s, box-shadow .25s, background .25s;
+    }
+    .field:focus-within {
+      border-color: #70a5ff;
+      background: rgba(8,13,30,.96);
+      box-shadow: 0 0 0 3px rgba(72,133,255,.12), 0 0 24px rgba(50,116,255,.13);
+    }
+    .field .field-icon { width: 1.25rem; height: 1.25rem; flex-shrink: 0; color: var(--nx-faint); }
+
+    /* input داخل .field از استایل پیش‌فرض Bootstrap جدا می‌شود */
+    .field .form-control {
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+      color: #fff;
+      font-size: .875rem;
+      padding: 1rem 0;
+    }
+    .field .form-control.py-compact { padding: .875rem 0; }
+    .field .form-control:focus { background: transparent; color: #fff; box-shadow: none; }
+    .field .form-control::placeholder { color: var(--nx-placeholder); opacity: 1; }
+    /* جلوگیری از زرد/سفید شدن فیلد توسط autofill مرورگر */
+    .field .form-control:-webkit-autofill {
+      -webkit-text-fill-color: #fff;
+      transition: background-color 9999s ease-out 0s;
+    }
+
+    .password-toggle {
+      padding: .25rem;
+      border: 0;
+      border-radius: .25rem;
+      color: var(--nx-faint);
+      line-height: 1;
+      transition: color .2s;
+    }
+    .password-toggle:hover { color: var(--nx-blue-soft); }
+    .password-toggle svg { width: 1.25rem; height: 1.25rem; }
+
+    .stack-5 { display: grid; gap: 1.25rem; }
+    .stack-3 { display: grid; gap: .75rem; }
+
+    .link-soft { color: var(--nx-blue); text-decoration: none; transition: color .2s; }
+    .link-soft:hover { color: var(--nx-blue-soft); }
+
+    .text-faint { color: var(--nx-faint); }
+    .text-soft  { color: var(--nx-muted); }
+
+    .divider { display: flex; align-items: center; gap: .75rem; }
+    .divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: rgba(255,255,255,.1); }
+
+    .form-check-input { background-color: #0f172a; border-color: #475569; }
+    .form-check-input:checked { background-color: #3b82f6; border-color: #3b82f6; }
+
+    /* ---------- Buttons ---------- */
+    .focus-ring:focus-visible { outline: 2px solid #a9c5ff; outline-offset: 4px; box-shadow: none; }
+
+    .neon-button {
+      --bs-btn-border-width: 0;
+      --bs-btn-hover-bg: transparent;
+      --bs-btn-active-bg: transparent;
+      --bs-btn-hover-color: #fff;
+      --bs-btn-active-color: #fff;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      border: 0;
+      color: #fff;
+      background: linear-gradient(110deg, #245dff 0%, #6948ff 38%, #a13cff 68%, #386bff 100%);
+      background-size: 230% 100%;
+      animation: button-flow 5.5s ease-in-out infinite, button-aura 3.2s ease-in-out infinite;
+      box-shadow: 0 8px 30px rgba(78,93,255,.38), inset 0 1px 0 rgba(255,255,255,.30);
+      transition: transform .22s, filter .22s;
+    }
+    .neon-button::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      z-index: -1;
+      background: linear-gradient(110deg, transparent 12%, rgba(255,255,255,.34) 42%, rgba(172,220,255,.12) 52%, transparent 78%);
+      transform: translateX(-130%) skewX(-18deg);
+      animation: button-sweep 4.8s ease-in-out infinite;
+    }
+    .neon-button::after {
+      content: "";
+      position: absolute;
+      inset: 1px;
+      border-radius: inherit;
+      border: 1px solid rgba(255,255,255,.13);
+      pointer-events: none;
+    }
+    .neon-button:hover {
+      color: #fff;
+      transform: translateY(-3px) scale(1.012);
+      filter: brightness(1.16) saturate(1.15);
+      box-shadow: 0 14px 42px rgba(91,91,255,.58), 0 0 34px rgba(130,72,255,.32);
+      animation-duration: 3s, 1.8s;
+    }
+    .neon-button:active { transform: translateY(0) scale(.985); }
+
+    .btn-ghost {
+      --bs-btn-color: var(--nx-label);
+      --bs-btn-hover-color: var(--nx-label);
+      --bs-btn-active-color: var(--nx-label);
+      --bs-btn-bg: transparent;
+      --bs-btn-hover-bg: transparent;
+      --bs-btn-active-bg: transparent;
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: .75rem;
+      color: var(--nx-label);
+      font-size: .875rem;
+      font-weight: 600;
+      transition: border-color .2s, background .2s;
+    }
+    .btn-ghost-violet:hover { border-color: rgba(196,181,253,.4); background: rgba(167,139,250,.05); }
+    .btn-ghost-blue:hover   { border-color: rgba(147,197,253,.4); background: rgba(96,165,250,.05); }
+
+    /* ---------- پیام‌های وضعیت ---------- */
+    .notice {
+      border-radius: .5rem;
+      padding: .5rem .75rem;
+      text-align: center;
+      font-size: .75rem;
+    }
+    .notice-blue   { color: var(--nx-blue-soft);   background: rgba(96,165,250,.10);  border: 1px solid rgba(96,165,250,.20); }
+    .notice-violet { color: var(--nx-violet-soft); background: rgba(167,139,250,.10); border: 1px solid rgba(167,139,250,.20); }
+
+    /* ---------- چرخش دوطرفه (Flip) ---------- */
+    .auth-perspective { perspective: 1500px; perspective-origin: 50% 50%; }
+    .auth-stage {
+      display: grid;
+      position: relative;
+      transform-style: preserve-3d;
+      transform: translateX(0) rotateY(0deg);
+      transform-origin: right center;
+      transition: transform 1.05s cubic-bezier(.22,.72,.16,1), transform-origin .5s ease, height .45s ease;
+    }
+    .auth-face {
+      align-self: start;
+      grid-area: 1 / 1;
+      width: 100%;
+      padding: .75rem;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      transform-style: preserve-3d;
+      overflow: hidden;
+    }
+    .auth-face--register { padding: 1.5rem; transform: rotateY(180deg); }
+    @media (min-width: 576px) {
+      .auth-face { padding: 2rem; }
+    }
+    .auth-stage.is-register {
+      transform: translateX(-100%) rotateY(-180deg);
+      transform-origin: right center;
+    }
+    /* در مسیر برگشت، لبه‌ی مقابل لولا می‌شود */
+    .auth-stage.is-returning { transform-origin: left center; }
+    .auth-stage.is-returning:not(.is-register) { transform: translateX(0) rotateY(0deg); }
+
+    .auth-stage.is-register .auth-face--login,
+    .auth-stage:not(.is-register) .auth-face--register { pointer-events: none; }
+
+    .face-topline {
+      height: 1px;
+      margin: -1.5rem -1.5rem 1.35rem;
+      background: linear-gradient(90deg, transparent, rgba(102,143,255,.55), rgba(191,83,255,.45), transparent);
+    }
+
+    @media (max-width: 640px) {
+      .auth-perspective { perspective: 1100px; }
+      .orb { filter: blur(54px); opacity: .58; }
+    }
+
+    /* ---------- Animations ---------- */
+    @keyframes blue-roam {
+      0%   { transform: translate3d(-4vw,-3vh,0) scale(.88); }
+      35%  { transform: translate3d(34vw,22vh,0) scale(1.08); }
+      72%  { transform: translate3d(58vw,58vh,0) scale(.96); }
+      100% { transform: translate3d(22vw,72vh,0) scale(1.18); }
+    }
+    @keyframes violet-roam {
+      0%   { transform: translate3d(5vw,5vh,0) scale(1); }
+      38%  { transform: translate3d(-38vw,-42vh,0) scale(1.12); }
+      70%  { transform: translate3d(-58vw,-12vh,0) scale(.9); }
+      100% { transform: translate3d(-22vw,-58vh,0) scale(1.16); }
+    }
+    @keyframes cyan-roam {
+      0%   { transform: translate3d(0,0,0) scale(.86); }
+      45%  { transform: translate3d(-42vw,-30vh,0) scale(1.16); }
+      100% { transform: translate3d(-18vw,32vh,0) scale(1); }
+    }
+    @keyframes pink-roam {
+      0%   { transform: translate3d(0,0,0) scale(1); }
+      50%  { transform: translate3d(48vw,-35vh,0) scale(.88); }
+      100% { transform: translate3d(18vw,30vh,0) scale(1.15); }
+    }
+    @keyframes button-flow {
+      0%, 100% { background-position: 0% 50%; }
+      50%      { background-position: 100% 50%; }
+    }
+    @keyframes button-aura {
+      0%, 100% { box-shadow: 0 8px 28px rgba(78,93,255,.30), 0 0 12px rgba(72,113,255,.12), inset 0 1px 0 rgba(255,255,255,.22); }
+      50%      { box-shadow: 0 10px 38px rgba(104,75,255,.52), 0 0 28px rgba(148,68,255,.30), inset 0 1px 0 rgba(255,255,255,.30); }
+    }
+    @keyframes button-sweep {
+      0%, 18%   { transform: translateX(-130%) skewX(-18deg); }
+      58%, 100% { transform: translateX(130%) skewX(-18deg); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .orb, .neon-button, .neon-button::before { animation: none !important; }
+      .auth-stage { transition: none !important; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+
+/* ---------- Compact register form (fits without scrolling) ---------- */
+.auth-face.auth-face--register {
+  --rp-y: 1.25rem;
+  --rp-x: 1.5rem;
+  padding: var(--rp-y) var(--rp-x);
+}
+@media (min-width: 576px) {
+  .auth-face.auth-face--register { --rp-x: 1.75rem; }
+}
+.auth-face--register .face-topline { margin: calc(var(--rp-y) * -1) calc(var(--rp-x) * -1) 1rem; }
+.register-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .625rem .75rem; }
+.register-grid .span-2 { grid-column: 1 / -1; }
+.auth-face--register .form-label { font-size: .8125rem; margin-bottom: .375rem; }
+.auth-face--register .field { gap: .5rem; padding-inline: .75rem; }
+.auth-face--register .field .form-control.py-compact { padding: .625rem 0; }
+.auth-face--register .field-error { margin-top: .25rem; }
+.auth-face--register .divider { margin-block: .875rem; }
+@media (max-width: 420px) {
+  .auth-face--register .field-icon { display: none; }
+}
+
+    .nx-footer { position: absolute; inset-inline: 0; bottom: .5rem; text-align: center; font-size: .75rem; color: var(--nx-muted); z-index: 1; }
+    .nx-footer a { display: inline-block; padding: .5rem .5rem; color: var(--nx-blue); text-decoration: none; }
+    .nx-footer a:hover { color: var(--nx-blue-soft); text-decoration: underline; }
+  

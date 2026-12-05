@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070914">
+  <title>NEXUS – Gaming Login & Register Page | Bootstrap 5 RTL Template</title>
+  <meta name="description" content="Free gaming login and register page built with Bootstrap 5. Responsive, RTL and Persian ready, glassmorphism, neon glow, flip card. MIT licensed.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/REPO-NAME/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NEXUS">
+  <meta property="og:title" content="NEXUS – Gaming Login & Register Page | Bootstrap 5 RTL Template">
+  <meta property="og:description" content="Free gaming login and register page built with Bootstrap 5. Responsive, RTL and Persian ready, glassmorphism, neon glow, flip card. MIT licensed.">
+  <meta property="og:url" content="https://YOUR-USERNAME.github.io/REPO-NAME/">
+  <meta property="og:image" content="https://YOUR-USERNAME.github.io/REPO-NAME/assets/social-preview.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Preview of the NEXUS gaming login page: a glass card with neon glow on a dark background">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NEXUS – Gaming Login & Register Page | Bootstrap 5 RTL Template">
+  <meta name="twitter:description" content="Free gaming login and register page built with Bootstrap 5. Responsive, RTL and Persian ready, glassmorphism, neon glow, flip card. MIT licensed.">
+  <meta name="twitter:image" content="https://YOUR-USERNAME.github.io/REPO-NAME/assets/social-preview.png">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NEXUS Gaming Login & Register Page",
+  "description": "Free gaming login and register page built with Bootstrap 5. Responsive, RTL and Persian ready, glassmorphism, neon glow, flip card. MIT licensed.",
+  "url": "https://YOUR-USERNAME.github.io/REPO-NAME/",
+  "codeRepository": "https://github.com/YOUR-USERNAME/REPO-NAME",
+  "programmingLanguage": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "license": "https://opensource.org/licenses/MIT",
+  "inLanguage": [
+    "fa",
+    "en"
+  ],
+  "image": "https://YOUR-USERNAME.github.io/REPO-NAME/assets/social-preview.png",
+  "keywords": "bootstrap 5, login page, register page, gaming ui, rtl, persian, glassmorphism, neon, html css template",
+  "author": {
+    "@type": "Person",
+    "name": "YOUR-NAME"
+  }
+}
+  </script>
+
+  <!-- Bootstrap 5.3 (RTL build) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet"
+        integrity="sha384-dpuaG1suU0eT09tx5plTaGMLBsfDLzUCCUXOY2j/LSvXYuG6Bqs43ALlhIqAJVRb" crossorigin="anonymous">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+
+<body class="scene">
+  <main class="position-relative min-vh-100 d-flex align-items-center justify-content-center px-3 py-4" style="isolation:isolate;overflow-y:clip;">
+
+    <h1 class="visually-hidden">NEXUS | ورود و ثبت‌نام به حساب بازیکن</h1>
+
+    <!-- پس‌زمینه -->
+    <div class="backdrop-layer" aria-hidden="true">
+      <div class="grid-overlay"></div>
+      <div class="orb orb-blue"></div>
+      <div class="orb orb-violet"></div>
+      <div class="orb orb-cyan"></div>
+      <div class="orb orb-pink"></div>
+    </div>
+
+    <section class="auth-wrap w-100">
+      <div class="auth-perspective">
+        <div id="authStage" class="auth-stage">
+
+          <!-- روی کارت: ورود -->
+          <section id="loginFace" class="auth-face auth-face--login glass" aria-hidden="false">
+            <h2 class="h5 fw-bold text-white mt-2 mb-4">ورود به حساب</h2>
+
+            <form id="loginForm" class="stack-5">
+              <div>
+                <label for="loginEmail" class="form-label d-block">ایمیل یا نام کاربری</label>
+                <div class="field">
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+                  <input id="loginEmail" name="email" type="email" class="form-control" autocomplete="username" required placeholder="player@example.com" dir="ltr">
+                </div>
+              </div>
+
+              <div>
+                <div class="d-flex align-items-center justify-content-between gap-3 mb-2">
+                  <label for="loginPassword" class="form-label mb-0">رمز عبور</label>
+                  <a href="#" class="link-soft focus-ring rounded small">رمز را فراموش کردی؟</a>
+                </div>
+                <div class="field">
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v3"/></svg>
+                  <input id="loginPassword" name="password" type="password" class="form-control" autocomplete="current-password" required placeholder="••••••••••" dir="ltr">
+                  <button type="button" class="btn password-toggle focus-ring" data-target="loginPassword" aria-label="نمایش رمز عبور">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2.5 12s3.2-6 9.5-6 9.5 6 9.5 6-3.2 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="d-flex align-items-center justify-content-between gap-3 pt-1">
+                <div class="form-check mb-0">
+                  <input class="form-check-input" type="checkbox" name="remember" id="remember">
+                  <label class="form-check-label text-soft small" for="remember">مرا به خاطر بسپار</label>
+                </div>
+                <span class="text-faint" style="font-size:.6875rem;">SECURE LOGIN</span>
+              </div>
+
+              <button type="submit" class="btn neon-button focus-ring w-100 py-3 fw-bold d-flex align-items-center justify-content-center gap-2" style="border-radius:.75rem;font-size:.875rem;">
+                ورود به حساب
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+
+              <p id="loginMessage" role="status" class="notice notice-blue d-none mb-0">فرم نمایشی است؛ برای ورود واقعی آن را به Backend متصل کن.</p>
+            </form>
+
+            <div class="divider my-4"><span class="text-faint small">حساب کاربری نداری؟</span></div>
+
+            <button type="button" id="toRegister" class="btn btn-ghost btn-ghost-violet focus-ring w-100 py-2">
+              ساخت حساب جدید <span style="color:var(--nx-violet)">←</span>
+            </button>
+          </section>
+
+          <!-- پشت کارت: ثبت‌نام -->
+          <section id="registerFace" class="auth-face auth-face--register glass" aria-hidden="true" inert>
+            <div class="face-topline"></div>
+
+            <form id="registerForm" class="register-grid">
+              <div>
+                <label for="registerName" class="form-label d-block">نام و نام خانوادگی</label>
+                <div class="field">
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c.7-4 3.2-6 7.5-6s6.8 2 7.5 6"/></svg>
+                  <input id="registerName" name="name" type="text" class="form-control py-compact" autocomplete="name" required minlength="2" placeholder="نام شما">
+                </div>
+              </div>
+
+              <div>
+                <label for="registerPhone" class="form-label d-block">شماره موبایل</label>
+                <div class="field">
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 5h4M11 18.5h2"/></svg>
+                  <input id="registerPhone" name="phone" type="tel" class="form-control py-compact" autocomplete="tel" inputmode="tel" required placeholder="0912 000 0000" dir="ltr">
+                </div>
+              </div>
+
+              <div class="span-2">
+                <label for="registerEmail" class="form-label d-block">ایمیل</label>
+                <div class="field">
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+                  <input id="registerEmail" name="email" type="email" class="form-control py-compact" autocomplete="email" required placeholder="player@example.com" dir="ltr">
+                </div>
+              </div>
+
+              <div>
+                <label for="registerPassword" class="form-label d-block">رمز عبور</label>
+                <div class="field">
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                  <input id="registerPassword" name="password" type="password" class="form-control py-compact" autocomplete="new-password" required minlength="8" placeholder="حداقل ۸ حرف" dir="ltr">
+                  <button type="button" class="btn password-toggle focus-ring" data-target="registerPassword" aria-label="نمایش رمز عبور">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2.5 12s3.2-6 9.5-6 9.5 6 9.5 6-3.2 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <label for="confirmPassword" class="form-label d-block">تأیید رمز عبور</label>
+                <div class="field">
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2.8 20 7v5.2c0 4.5-3.1 7.4-8 9-4.9-1.6-8-4.5-8-9V7l8-4.2Z"/><path d="m8.7 12.1 2.1 2.1 4.7-4.8"/></svg>
+                  <input id="confirmPassword" name="password_confirmation" type="password" class="form-control py-compact" autocomplete="new-password" required placeholder="تکرار رمز" dir="ltr">
+                  <button type="button" class="btn password-toggle focus-ring" data-target="confirmPassword" aria-label="نمایش تأیید رمز عبور">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2.5 12s3.2-6 9.5-6 9.5 6 9.5 6-3.2 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+                  </button>
+                </div>
+                <p id="passwordMismatch" class="d-none mt-2 mb-0 small" style="color:var(--nx-rose)" role="alert">رمزها یکسان نیستند.</p>
+              </div>
+
+              <button type="submit" class="btn neon-button focus-ring w-100 py-2 span-2 fw-bold d-flex align-items-center justify-content-center gap-2" style="border-radius:.75rem;font-size:.875rem;">
+                ساخت حساب کاربری
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+
+              <p id="registerMessage" role="status" class="notice notice-violet d-none mb-0">فرم نمایشی است؛ برای ثبت‌نام واقعی باید به Backend متصل شود.</p>
+            </form>
+
+            <div class="divider"><span class="text-faint small">از قبل حساب داری؟</span></div>
+
+            <button type="button" id="toLogin" class="btn btn-ghost btn-ghost-blue focus-ring w-100 py-2">
+              ورود به حساب کاربری <span style="color:var(--nx-blue)">←</span>
+            </button>
+          </section>
+
+        </div>
+      </div>
+    </section>
+    <footer class="nx-footer"><a href="https://github.com/ariansaed/nexus-gaming-login-bootstrap5" rel="noopener">کد منبع در GitHub</a> · MIT</footer>
+  </main>
+<script src="main.js"></script>
+</body>
+</html>
